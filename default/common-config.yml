@@ -13,6 +13,8 @@ services:
           memory: 700m
     environment:
       SPRING_RABBITMQ_HOST: rabbitmq
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
 
   microservice-configserver-config:
     extends:
